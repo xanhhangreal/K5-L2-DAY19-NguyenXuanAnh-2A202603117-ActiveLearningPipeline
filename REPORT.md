@@ -4,7 +4,7 @@
 
 Cả bốn phase dùng trọng số khởi tạo `yolo26n.pt` và cùng bộ test cố định gồm 30 ảnh. Trong 95 box test có 80 car, 5 truck và 10 pedestrian.
 
-Danh sách 20 ảnh vòng 0 khớp với kết quả của `init --seed 42`. Công cụ xáo trộn ảnh trong từng đoạn ghi, lấy luân phiên giữa các đoạn và loại các khung hình quá gần nhau. Cách chọn này giúp tập train ban đầu có ảnh từ nhiều đoạn và có thể tái lập trước khi dùng model để chọn ảnh. Quy ước bổ sung khi gán nhãn: N/A (hồ sơ bài làm chỉ ghi nhận guideline chung).
+Danh sách 20 ảnh vòng 0 khớp với kết quả của `init --seed 42`. Công cụ xáo trộn ảnh trong từng đoạn ghi, lấy luân phiên giữa các đoạn và loại các khung hình quá gần nhau. Cách chọn này giúp tập train ban đầu có ảnh từ nhiều đoạn và có thể tái lập trước khi dùng model để chọn ảnh. Tôi dùng cùng hướng dẫn gán nhãn của lớp cho bộ test và tất cả các vòng train, không bổ sung quy ước riêng.
 
 ## 2. Kết quả từng phase
 
